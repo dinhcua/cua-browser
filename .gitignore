@@ -1,0 +1,11 @@
+node_modules
+./client/node_modules
+./server/node_modules
+./client/dist
+./server/dist
+./client/build
+./server/build
+./client/dist-ssr
+./server/dist-ssr
+./client/dist-ssr
+.env
